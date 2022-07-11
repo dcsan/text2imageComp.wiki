@@ -1,0 +1,1 @@
+Comparing different TextToImage generators
