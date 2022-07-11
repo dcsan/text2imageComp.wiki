@@ -2,7 +2,7 @@ Welcome to the text2imageComp wiki!
 
 Comparing text2image generators
 
-- [aesthetics](aesthetics.md)
+- [aesthetics](aesthetics)
 - [Comparing](Comparing.md)
 - [[Notes]]
 
