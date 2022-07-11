@@ -1,19 +1,14 @@
+Comparing different TextToImage generators
+
 # Prompts
 
-- rainy tokyo street scene at night lots of neon lights reflections high resolution photo
-- high resolution photo of an octopush riding a skateboard
-- a huge octopus climbing up the empire state building
-- an octopus riding a skateboard
-- the definition of beauty
-- (calm, psychedelic)
-- a paparazzi photo of mick jagger eating a hamburger by andy warhol
-- a color paparazzi photo of Mick Jagger eating a hamburger national inquirer cover
+see [prompts.txt](prompts.txt)
 
-
-
-## Concepts / Beauty
+# Concepts
 
 How well does the bot create images to capture abstract concepts?
+
+## Beauty
 
 > _The definition of beauty_
 
@@ -36,7 +31,7 @@ How well does the bot create images to capture abstract concepts?
 | midjourney | <img src="unicorn-rainbow/midj.png" width="250px" /> |
 | simulacra | <img src="unicorn-rainbow/simu.png" width="250px" /> |
 
-## Faces
+# Faces
 
 > _A high resolution photo of a girl putting make up on in the mirror looking at herself_
 
@@ -53,7 +48,7 @@ How well does the bot create images to capture abstract concepts?
 | simulacra | <img src="paparazzi/simu.png" width="250px" /> |
 
 
-## Tokyo
+# Scenes
 
 > rainy tokyo street scene at night lots of neon lights reflections high resolution photo
 
@@ -67,7 +62,7 @@ How well does the bot create images to capture abstract concepts?
 
 Extending concepts to the fantastical
 
-## Octo Climb
+## Octopus Climber
 
 > A huge octopus climbing up the empire state building
 
@@ -77,7 +72,7 @@ Extending concepts to the fantastical
 | simulacra | <img src="octoclimb/simu.png" width="250px" /> |
 
 
-## Octo Skater
+## Octopus Skater
 
 > _an octopus riding a skateboard_
 
@@ -96,6 +91,38 @@ Extending concepts to the fantastical
 | --- | --- |
 | midjourney | <img src="calm-psych/midj.png" width="250px" /> |
 | simulacra | <img src="calm-psych/simu.png" width="250px" /> |
+
+# Storytelling
+
+> _For sale baby shoes, never worn_
+
+| bot | image | .. |
+| --- | --- | -- |
+| midjourney | <img src="baby-shoes/midj.png" width="250px" /> | .. |
+| simulacra | <img src="baby-shoes/simu.png" width="250px" /> | <img src="baby-shoes/simu2.png" width="250px" /> |
+
+
+> _It was a dark and stormy night_
+
+| bot | image | .. |
+| --- | --- | -- |
+| midjourney | <img src="dark-stormy/midj.png" width="250px" /> | .. |
+| simulacra | <img src="dark-stormy/simu.png" width="250px" /> | <img src="dark-stormy/simu2.png" width="250px" /> |
+
+
+# Abstract
+
+
+# Illustrative
+
+> The court jester cyberpunk playing card illustration
+
+
+| bot | image | .. |
+| --- | --- | -- |
+| midjourney | <img src="cyber-jester/midj.png" width="250px" /> | .. |
+| simulacra | <img src="cyber-jester/simu.png" width="250px" /> | <img src="cyber-jester/simu2.png" width="250px" /> |
+
 
 
 
