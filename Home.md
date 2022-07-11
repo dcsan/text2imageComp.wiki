@@ -8,3 +8,8 @@ Comparing text2image generators
 - [Prompts](prompts.txt)
 
 
+
+Other references from Simulacra:
+
+- https://github.com/JD-P/simulacra-aesthetic-captions
+

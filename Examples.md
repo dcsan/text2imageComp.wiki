@@ -8,8 +8,6 @@ see [prompts.txt](prompts.txt)
 
 How well does the bot create images to capture abstract concepts?
 
-## Beauty
-
 > _The definition of beauty_
 
 | bot | image |
@@ -17,19 +15,6 @@ How well does the bot create images to capture abstract concepts?
 | midjourney | <img src="beauty/midj.png" width="250px" /> |
 | simulacra | <img src="beauty/simu.png" width="250px" /> |
 
-> _Time travelers_
-
-| bot | image |
-| --- | --- |
-| midjourney | <img src="time-travelers/midj.png" width="250px" /> |
-| simulacra | <img src="time-travelers/simu.png" width="250px" /> |
-
-> _Unicorns and rainbows for everyone_
-
-| bot | image |
-| --- | --- |
-| midjourney | <img src="unicorn-rainbow/midj.png" width="250px" /> |
-| simulacra | <img src="unicorn-rainbow/simu.png" width="250px" /> |
 
 # Faces
 
@@ -56,6 +41,20 @@ How well does the bot create images to capture abstract concepts?
 | --- | --- |
 | midjourney | <img src="tokyo/midj.png" width="250px" /> |
 | simulacra | <img src="tokyo/simu.png" width="250px" /> |
+
+> _Time travelers_
+
+| bot | image |
+| --- | --- |
+| midjourney | <img src="time-travelers/midj.png" width="250px" /> |
+| simulacra | <img src="time-travelers/simu.png" width="250px" /> |
+
+> _Unicorns and rainbows for everyone_
+
+| bot | image |
+| --- | --- |
+| midjourney | <img src="unicorn-rainbow/midj.png" width="250px" /> |
+| simulacra | <img src="unicorn-rainbow/simu.png" width="250px" /> |
 
 
 # Extrapolation
