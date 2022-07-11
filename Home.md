@@ -2,8 +2,8 @@ Welcome to the text2imageComp wiki!
 
 Comparing text2image generators
 
-- [aesthetics](aesthetics)
-- [Comparing](Comparing)
+- [Comparison](comparison)
+- [Aesthetics](aesthetics)
 - [Notes](Notes)
 
 
