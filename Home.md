@@ -4,6 +4,6 @@ Comparing text2image generators
 
 - [aesthetics](aesthetics.md)
 - [Comparing](Comparing.md)
-- [Notes](Notes.md)
+- [[Notes]]
 
 
