@@ -2,7 +2,7 @@ Comparing different TextToImage generators
 
 # Prompts
 
-see [prompts.txt](prompts)
+see [prompts.txt](prompts.txt)
 
 - rainy tokyo street scene at night lots of neon lights reflections high resolution photo
 - high resolution photo of an octopush riding a skateboard
