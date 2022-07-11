@@ -56,6 +56,13 @@ How well does the bot create images to capture abstract concepts?
 | midjourney | <img src="unicorn-rainbow/midj.png" width="250px" /> |
 | simulacra | <img src="unicorn-rainbow/simu.png" width="250px" /> |
 
+> establishing shot: the criminal's lair, laid deep in the mountains, shot from above from a helicopter. bats are flying out of the windows. dark and foggy background. dusky sky approaching sunset
+
+| bot | image |
+| --- | --- |
+| midjourney | <img src="lair/midj.png" width="250px" /> |
+| simulacra | <img src="lair/simu.png" width="250px" /> |
+
 
 # Extrapolation
 
@@ -109,6 +116,19 @@ Extending concepts to the fantastical
 | simulacra | <img src="dark-stormy/simu.png" width="250px" /> | <img src="dark-stormy/simu2.png" width="250px" /> |
 
 
+> a paparazzi photograph of Jesus going into a nightclub. Flash photography, blurred people
+
+# Objects
+
+> an invention for keeping everyone happy
+
+| bot | image | .. |
+| --- | --- | -- |
+| midjourney | <img src="happy-machine/midj.png" width="250px" /> | .. |
+| simulacra | <img src="happy-machine/simu.png" width="250px" /> | <img src="happy-machine/simu2.png" width="250px" /> |
+
+
+
 # Abstract
 
 
@@ -123,5 +143,19 @@ Extending concepts to the fantastical
 | simulacra | <img src="cyber-jester/simu.png" width="250px" /> | <img src="cyber-jester/simu2.png" width="250px" /> |
 
 
+# Style Transfer
 
+> noah's ark painting by picasso
+
+| bot | image | .. |
+| --- | --- | -- |
+| midjourney | <img src="noah/midj.png" width="250px" /> | .. |
+| simulacra | <img src="noah/simu.png" width="250px" /> | <img src="noah/simu2.png" width="250px" /> |
+
+> noah's ark painting by Jack Kirby
+
+| bot | image | .. |
+| --- | --- | -- |
+| midjourney | <img src="noah-kirby/midj.png" width="250px" /> | .. |
+| simulacra | <img src="noah-kirby/simu.png" width="250px" /> | <img src="noah-kirby/simu2.png" width="250px" /> |
 
