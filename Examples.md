@@ -12,7 +12,7 @@ How well does the bot create images to capture abstract concepts?
 
 | bot | image |
 | --- | --- |
-| midjourney | <img src="beauty/midj.png" width="250px" /> |
+| midjourney | [<img src="beauty/midj.png" width="250px" />](beauty/midj.png) |
 | simulacra | <img src="beauty/simu.png" width="250px" /> |
 
 
@@ -39,14 +39,14 @@ How well does the bot create images to capture abstract concepts?
 
 | bot | image |
 | --- | --- |
-| midjourney | <img src="tokyo/midj.png" width="250px" /> |
-| simulacra | <img src="tokyo/simu.png" width="250px" /> |
+| midjourney | [<img src="tokyo/midj.png" width="250px" />](tokyo/midj.png) |
+| simulacra | [<img src="tokyo/simu.png" width="250px" />](tokyo/simu.png) |
 
 > _Time travelers_
 
 | bot | image |
 | --- | --- |
-| midjourney | <img src="time-travelers/midj.png" width="250px" /> |
+| midjourney | [<img src="time-travelers/midj.png" width="250px" />](time-travelers/midj.png) |
 | simulacra | <img src="time-travelers/simu.png" width="250px" /> |
 
 > _Unicorns and rainbows for everyone_
