@@ -67,8 +67,8 @@ How well does the bot create images to capture abstract concepts?
 
 | bot | image |
 | --- | --- |
-| midjourney | <img width='250px' src="unicorn-rainbow/midj.png" /> |
-| simulacra | <img width='250px' src="unicorn-rainbow/simu.png" /> |
+| midjourney | <img width='250px' src="rainbow-unicorn/midj.png" /> |
+| simulacra | <img width='250px' src="rainbow-unicorn/simu.png" />  <img width='250px' src="rainbow-unicorn/simu2.png" /> |
 
 > establishing shot: the criminal's lair, laid deep in the mountains, shot from above from a helicopter. bats are flying out of the windows. dark and foggy background. dusky sky approaching sunset
 
@@ -84,7 +84,7 @@ Extending concepts to the fantastical
 
 ## Octopus Climber
 
-> A huge octopus climbing up the empire state building
+> A huge octopus climbing up the Empire State building
 
 | bot | image |
 | --- | --- |
@@ -94,7 +94,7 @@ Extending concepts to the fantastical
 
 ## Octopus Skater
 
-> _an octopus riding a skateboard_
+> an octopus riding a skateboard
 
 
 | bot | image |
@@ -111,14 +111,14 @@ Extending concepts to the fantastical
 | simulacra | <img width='250px' src="ghostbusters/simu.png" /> <img width='250px' src="ghostbusters/simu2.png" /> <img width='250px' src="ghostbusters/simu3.png" /> <img width='250px' src="ghostbusters/simu4.png" /> <img width='250px' src="ghostbusters/simu5.png" /> |
 
 
-## calm, psychedelic
-
-> calm, psychedelic
+> a new type of fish discovered in the deepest darkest sea, neon lighting vivid saturated palette
 
 | bot | image |
 | --- | --- |
-| midjourney | <img width='250px' src="calm-psych/midj.png" /> |
-| simulacra | <img width='250px' src="calm-psych/simu.png" /> |
+| midjourney | <img width='250px' src="ghostbusters/midj.png" /> |
+| simulacra | <img width='250px' src="ghostbusters/simu.png" /> <img width='250px' src="ghostbusters/simu2.png" /> <img width='250px' src="ghostbusters/simu3.png" /> <img width='250px' src="ghostbusters/simu4.png" /> <img width='250px' src="ghostbusters/simu5.png" /> |
+
+
 
 # Storytelling
 
@@ -140,6 +140,13 @@ Extending concepts to the fantastical
 
 > a paparazzi photograph of Jesus going into a nightclub. Flash photography, blurred people
 
+
+| bot | image | .. |
+| --- | --- | -- |
+| midjourney | <img width='250px' src="jesus-club/midj.png" /> | .. |
+| simulacra | <img width='250px' src="jesus-club/simu.png" /> <img width='250px' src="jesus-club/simu2.png" /> | .. |
+
+
 # Objects
 
 > an invention for keeping everyone happy
@@ -158,6 +165,15 @@ Extending concepts to the fantastical
 | --- | --- | -- |
 | midjourney | <img width='250px' src="panic-attack/midj.png" /> | .. |
 | simulacra | <img width='250px' src="panic-attack/simu.png" /> <img width='250px' src="panic-attack/simu2.png" /> <img width='250px' src="panic-attack/simu3.png" /> <img width='250px' src="panic-attack/simu4.png" /> <img width='250px' src="panic-attack/simu5.png" /> | .. |
+
+## calm, psychedelic
+
+> calm, psychedelic
+
+| bot | image |
+| --- | --- |
+| midjourney | <img width='250px' src="calm-psych/midj.png" /> |
+| simulacra | <img width='250px' src="calm-psych/simu.png" /> |
 
 
 # Illustrative
@@ -193,6 +209,35 @@ Extending concepts to the fantastical
 | --- | --- |
 | midjourney | <img width='250px' src="cubist/midj.png" /> |
 | simulacra | <img width='250px' src="cubist/simu.png" /> |
+
+# Complex sentences
+
+Mixing multiple subjects in a sentence can confuse the bot. One item can overpower another eg
+- Empire State and Octopus - Empire State is more important than Octopus, perhaps as it has more references (like a TFIDF filter on BoW)
+- Octopus and Building - a more fair match
+
+potentially you can also change the focus of the sentence by adding more adjectives or emphasizing the subject?
+
+> Close up photograph of adjective adjective <subject>
+vs
+> <subject> doing <action> to <object>
+
+This can then be embellished into a full prompt
+
+> Rare photo of horror scene: An octopus sits on the side of a skyscraper, atmosphere of death by dragan bibin hans thoma greg rutkowski Alexandros Pyromallis Nekro chet zar michael hussar, detailed
+
+
+| bot | image | prompt |
+| --- | --- | --- |
+| midjourney | <img width='250px' src="complex/octopus-empire-state/midj.png" /> | A huge octopus climbing up the outside of the Empire State building |
+| midjourney | <img width='250px' src="complex/octopus-skyscraper/midj.png" /> | Close up photograph of a huge scary Octopus with many tentacles climbing a skyscraper |
+| midjourney | <img width='250px' src="complex/octopus-scene/midj.png" /> <img width='250px' src="complex/octopus-scene/midj2.png" /> <img width='250px' src="complex/octopus-scene/midj3.png" /> | Rare photo of horror scene: An octopus sits on the side of a skyscraper, atmosphere of death by dragan bibin hans thoma greg rutkowski Alexandros Pyromallis Nekro chet zar michael hussar, detailed  |
+| simulacra | <img width='250px' src="complex/octopus-empire-state/simu.png" /> <img width='250px' src="complex/octopus-empire-state/simu2.png" /> | A huge octopus climbing up the outside of the Empire State building |
+| simulacra | <img width='250px' src="complex/octopus-skyscraper/simu.png" /> <img width='250px' src="complex/octopus-skyscraper/simu2.png" /> <img width='250px' src="complex/octopus-skyscraper/simu3.png" /> <img width='250px' src="complex/octopus-skyscraper/simu4.png" /> | Close up photograph of a huge scary Octopus with many tentacles climbing a skyscraper |
+| simulacra | <img width='250px' src="complex/octopus-scene/simu.png" /> | Rare photo of horror scene: An octopus sits on the side of a skyscraper, atmosphere of death by dragan bibin hans thoma greg rutkowski Alexandros Pyromallis Nekro chet zar michael hussar, detailed  |
+
+
+
 
 ----
 
