@@ -2,17 +2,6 @@
 
 Comparing different TextToImage generators across a range of properties and capabilities.
 
-<style type="text/css" rel="stylesheet">
-h2 {
-    border-bottom: 1px solid #ccc;
-}
-img {
-    width: 250px;
-    border-radius: 5px;
-    /* box-shadow: -1px -1px 2px #CCC; */
-}
-</style>
-
 - Prompts - see [prompts.txt](prompts.txt)
 
 ## Concepts
@@ -23,7 +12,7 @@ How well does the bot create images to capture abstract concepts?
 
 | bot | image |
 | --- | --- |
-| midjourney | [![beauty](beauty/midj.png" />](beauty/midj.png" /> |
+| midjourney | [<img width='250px' src="beauty/midj.png" />](beauty/midj.png) |
 | simulacra | <img width='250px' src="beauty/simu.png" /> |
 
 
@@ -131,7 +120,7 @@ Extending concepts to the fantastical
 | bot | image | .. |
 | --- | --- | -- |
 | midjourney | <img width='250px' src="baby-shoes/midj.png" /> | .. |
-| simulacra | <img width='250px' src="baby-shoes/simu.png" /> | <img width='250px' src="baby-shoes/simu2.png" /> |
+| simulacra | <img width='250px' src="baby-shoes/simu.png" /> <img width='250px' src="baby-shoes/simu2.png" /> | .. |
 
 
 > _It was a dark and stormy night_
@@ -189,7 +178,7 @@ Extending concepts to the fantastical
 | bot | image | .. | .. | .. |
 | --- | --- | -- | -- | -- |
 | midjourney | <img width='250px' src="noah-kirby/midj.png" /> | .. |
-| simulacra | <img width='250px' src="noah-kirby/simu.png" /> | <img width='250px' src="noah-kirby/simu2.png" /> | <img width='250px' src="noah-kirby/simu3.png" /> | <img width='250px' src="noah-kirby/simu4.png" />
+| simulacra | <img width='250px' src="noah-kirby/simu.png" /> <img width='250px' src="noah-kirby/simu2.png" /> <img width='250px' src="noah-kirby/simu3.png" /> <img width='250px' src="noah-kirby/simu4.png" /> |
 
 > Cubist Art, create a painting or sculpture that is abstract and geometric in style. The work should be composed of basic shapes and have aflat, two-dimensional appearance. The colors should be bold and primary colors.
 
@@ -200,3 +189,13 @@ Extending concepts to the fantastical
 
 ...
 
+<style type="text/css" rel="stylesheet">
+h2 {
+    border-bottom: 1px solid #ccc;
+}
+img {
+    width: 250px;
+    border-radius: 5px;
+    /* box-shadow: -1px -1px 2px #CCC; */
+}
+</style>
