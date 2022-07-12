@@ -15,7 +15,6 @@ How well does the bot create images to capture abstract concepts?
 | midjourney | [<img width='250px' src="beauty/midj.png" />](beauty/midj.png) |
 | simulacra | <img width='250px' src="beauty/simu.png" /> <img width='250px' src="beauty/simu2.png" /> <img width='250px' src="beauty/simu3.png" />|
 
-
 # Faces
 
 > _A high resolution photo of a girl putting make up on in the mirror looking at herself_
@@ -38,7 +37,6 @@ How well does the bot create images to capture abstract concepts?
 | --- | --- | --- |
 | midjourney | <img width='250px' src="real-beauty/midj.png" /> |
 | simulacra | <img width='250px' src="real-beauty/simu.png" /> <img width='250px' src="real-beauty/simu2.png" /> <img width='250px' src="real-beauty/simu3.png" /> |
-
 
 # Scenes
 
@@ -77,7 +75,6 @@ How well does the bot create images to capture abstract concepts?
 | midjourney | <img width='250px' src="lair/midj.png" /> |
 | simulacra | <img width='250px' src="lair/simu.png" /> |
 
-
 # Extrapolation
 
 Extending concepts to the fantastical
@@ -91,11 +88,9 @@ Extending concepts to the fantastical
 | midjourney | <img width='250px' src="octoclimb/midj.png" /> |
 | simulacra | <img width='250px' src="octoclimb/simu.png" /> |
 
-
 ## Octopus Skater
 
 > an octopus riding a skateboard
-
 
 | bot | image |
 | --- | --- |
@@ -110,15 +105,12 @@ Extending concepts to the fantastical
 | midjourney | <img width='250px' src="ghostbusters/midj.png" /> |
 | simulacra | <img width='250px' src="ghostbusters/simu.png" /> <img width='250px' src="ghostbusters/simu2.png" /> <img width='250px' src="ghostbusters/simu3.png" /> <img width='250px' src="ghostbusters/simu4.png" /> <img width='250px' src="ghostbusters/simu5.png" /> |
 
-
 > a new type of fish discovered in the deepest darkest sea, neon lighting vivid saturated palette
 
 | bot | image |
 | --- | --- |
 | midjourney | <img width='250px' src="ghostbusters/midj.png" /> |
 | simulacra | <img width='250px' src="ghostbusters/simu.png" /> <img width='250px' src="ghostbusters/simu2.png" /> <img width='250px' src="ghostbusters/simu3.png" /> <img width='250px' src="ghostbusters/simu4.png" /> <img width='250px' src="ghostbusters/simu5.png" /> |
-
-
 
 # Storytelling
 
@@ -129,7 +121,6 @@ Extending concepts to the fantastical
 | midjourney | <img width='250px' src="baby-shoes/midj.png" /> | .. |
 | simulacra | <img width='250px' src="baby-shoes/simu.png" /> <img width='250px' src="baby-shoes/simu2.png" /> | .. |
 
-
 > _It was a dark and stormy night_
 
 | bot | image | .. |
@@ -137,15 +128,12 @@ Extending concepts to the fantastical
 | midjourney | <img width='250px' src="dark-stormy/midj.png" /> | .. |
 | simulacra | <img width='250px' src="dark-stormy/simu.png" /> <img width='250px' src="dark-stormy/simu2.png" /> | .. |
 
-
 > a paparazzi photograph of Jesus going into a nightclub. Flash photography, blurred people
-
 
 | bot | image | .. |
 | --- | --- | -- |
 | midjourney | <img width='250px' src="jesus-club/midj.png" /> | .. |
 | simulacra | <img width='250px' src="jesus-club/simu.png" /> <img width='250px' src="jesus-club/simu2.png" /> | .. |
-
 
 # Objects
 
@@ -155,7 +143,6 @@ Extending concepts to the fantastical
 | --- | --- | -- |
 | midjourney | <img width='250px' src="happy-machine/midj.png" /> | .. |
 | simulacra | <img width='250px' src="happy-machine/simu.png" /> <img width='250px' src="happy-machine/simu2.png" /> |
-
 
 # Emotion
 
@@ -175,17 +162,14 @@ Extending concepts to the fantastical
 | midjourney | <img width='250px' src="calm-psych/midj.png" /> |
 | simulacra | <img width='250px' src="calm-psych/simu.png" /> |
 
-
 # Illustrative
 
 > The court jester cyberpunk playing card illustration
-
 
 | bot | image | .. |
 | --- | --- | -- |
 | midjourney | <img width='250px' src="cyber-jester/midj.png" /> | .. |
 | simulacra | <img width='250px' src="cyber-jester/simu.png" /> <img width='250px' src="cyber-jester/simu2.png" /> |
-
 
 # Style Transfer
 
@@ -213,6 +197,7 @@ Extending concepts to the fantastical
 # Complex sentences
 
 Mixing multiple subjects in a sentence can confuse the bot. One item can overpower another eg
+
 - Empire State and Octopus - Empire State is more important than Octopus, perhaps as it has more references (like a TFIDF filter on BoW)
 - Octopus and Building - a more fair match
 
@@ -226,7 +211,6 @@ This can then be embellished into a full prompt
 
 > Rare photo of horror scene: An octopus sits on the side of a skyscraper, atmosphere of death by dragan bibin hans thoma greg rutkowski Alexandros Pyromallis Nekro chet zar michael hussar, detailed
 
-
 | bot | image | prompt |
 | --- | --- | --- |
 | midjourney | <img width='250px' src="complex/octopus-empire-state/midj.png" /> | A huge octopus climbing up the outside of the Empire State building |
@@ -235,9 +219,6 @@ This can then be embellished into a full prompt
 | simulacra | <img width='250px' src="complex/octopus-empire-state/simu.png" /> <img width='250px' src="complex/octopus-empire-state/simu2.png" /> | A huge octopus climbing up the outside of the Empire State building |
 | simulacra | <img width='250px' src="complex/octopus-skyscraper/simu.png" /> <img width='250px' src="complex/octopus-skyscraper/simu2.png" /> <img width='250px' src="complex/octopus-skyscraper/simu3.png" /> <img width='250px' src="complex/octopus-skyscraper/simu4.png" /> | Close up photograph of a huge scary Octopus with many tentacles climbing a skyscraper |
 | simulacra | <img width='250px' src="complex/octopus-scene/simu.png" /> | Rare photo of horror scene: An octopus sits on the side of a skyscraper, atmosphere of death by dragan bibin hans thoma greg rutkowski Alexandros Pyromallis Nekro chet zar michael hussar, detailed  |
-
-
-
 
 ----
 
@@ -248,6 +229,6 @@ h2 {
 img {
     width: 250px;
     border-radius: 5px;
-    /* box-shadow: -1px -1px 2px #CCC; */
+    /*box-shadow: -1px -1px 2px #CCC;*/
 }
 </style>
