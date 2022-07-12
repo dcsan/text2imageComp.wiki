@@ -28,7 +28,7 @@ How well does the bot create images to capture abstract concepts?
 
 | bot | image | comment |
 | --- | --- | --- |
-| midjourney | <img width='250px' src="paparazzi/midj.png" /> |
+| midjourney | <img width='250px' src="paparazzi/mj.png" /> |
 | simulacra | <img width='250px' src="paparazzi/simu.png" /> |
 
 > a realistic beautiful woman, night time, wavy hairstyle, white hair, character concept art, created by Ross Tran, intricate accurate details, artstation trending, octane render, cinematic color grading, muted colors, soft light, cinematic, 8K
@@ -65,14 +65,14 @@ How well does the bot create images to capture abstract concepts?
 
 | bot | image |
 | --- | --- |
-| midjourney | <img width='250px' src="rainbow-unicorn/midj.png" /> |
+| midjourney | <img width='250px' src="rainbow-unicorn/mj.png" /> |
 | simulacra | <img width='250px' src="rainbow-unicorn/simu.png" />  <img width='250px' src="rainbow-unicorn/simu2.png" /> |
 
 > establishing shot: the criminal's lair, laid deep in the mountains, shot from above from a helicopter. bats are flying out of the windows. dark and foggy background. dusky sky approaching sunset
 
 | bot | image |
 | --- | --- |
-| midjourney | <img width='250px' src="lair/midj.png" /> |
+| midjourney | <img width='250px' src="lair/mj.png" /> |
 | simulacra | <img width='250px' src="lair/simu.png" /> |
 
 # Extrapolation
@@ -85,7 +85,7 @@ Extending concepts to the fantastical
 
 | bot | image |
 | --- | --- |
-| midjourney | <img width='250px' src="octoclimb/midj.png" /> |
+| midjourney | <img width='250px' src="octoclimb/mj.png" /> |
 | simulacra | <img width='250px' src="octoclimb/simu.png" /> |
 
 ## Octopus Skater
@@ -102,14 +102,14 @@ Extending concepts to the fantastical
 
 | bot | image |
 | --- | --- |
-| midjourney | <img width='250px' src="ghostbusters/midj.png" /> |
+| midjourney | <img width='250px' src="ghostbusters/mj.png" /> |
 | simulacra | <img width='250px' src="ghostbusters/simu.png" /> <img width='250px' src="ghostbusters/simu2.png" /> <img width='250px' src="ghostbusters/simu3.png" /> <img width='250px' src="ghostbusters/simu4.png" /> <img width='250px' src="ghostbusters/simu5.png" /> |
 
 > a new type of fish discovered in the deepest darkest sea, neon lighting vivid saturated palette
 
 | bot | image |
 | --- | --- |
-| midjourney | <img width='250px' src="ghostbusters/midj.png" /> |
+| midjourney | <img width='250px' src="neon-fish/mj.png" /> |
 | simulacra | <img width='250px' src="ghostbusters/simu.png" /> <img width='250px' src="ghostbusters/simu2.png" /> <img width='250px' src="ghostbusters/simu3.png" /> <img width='250px' src="ghostbusters/simu4.png" /> <img width='250px' src="ghostbusters/simu5.png" /> |
 
 # Storytelling
@@ -118,21 +118,21 @@ Extending concepts to the fantastical
 
 | bot | image | .. |
 | --- | --- | -- |
-| midjourney | <img width='250px' src="baby-shoes/midj.png" /> | .. |
+| midjourney | <img width='250px' src="baby-shoes/mj2.png" /> | .. |
 | simulacra | <img width='250px' src="baby-shoes/simu.png" /> <img width='250px' src="baby-shoes/simu2.png" /> | .. |
 
 > _It was a dark and stormy night_
 
 | bot | image | .. |
 | --- | --- | -- |
-| midjourney | <img width='250px' src="dark-stormy/midj.png" /> | .. |
+| midjourney | <img width='250px' src="dark-stormy/mj.png" /> | .. |
 | simulacra | <img width='250px' src="dark-stormy/simu.png" /> <img width='250px' src="dark-stormy/simu2.png" /> | .. |
 
 > a paparazzi photograph of Jesus going into a nightclub. Flash photography, blurred people
 
 | bot | image | .. |
 | --- | --- | -- |
-| midjourney | <img width='250px' src="jesus-club/midj.png" /> | .. |
+| midjourney | <img width='250px' src="jesus-club/mj3.png" /> | .. |
 | simulacra | <img width='250px' src="jesus-club/simu.png" /> <img width='250px' src="jesus-club/simu2.png" /> | .. |
 
 # Objects
@@ -141,7 +141,7 @@ Extending concepts to the fantastical
 
 | bot | image | .. |
 | --- | --- | -- |
-| midjourney | <img width='250px' src="happy-machine/midj.png" /> | .. |
+| midjourney | <img width='250px' src="happy-machine/mj.png" /> | .. |
 | simulacra | <img width='250px' src="happy-machine/simu.png" /> <img width='250px' src="happy-machine/simu2.png" /> |
 
 # Emotion
@@ -168,7 +168,7 @@ Extending concepts to the fantastical
 
 | bot | image | .. |
 | --- | --- | -- |
-| midjourney | <img width='250px' src="cyber-jester/midj.png" /> | .. |
+| midjourney | <img width='250px' src="cyber-jester/mj.png" /> | .. |
 | simulacra | <img width='250px' src="cyber-jester/simu.png" /> <img width='250px' src="cyber-jester/simu2.png" /> |
 
 # Style Transfer
@@ -177,14 +177,14 @@ Extending concepts to the fantastical
 
 | bot | image | .. |
 | --- | --- | -- |
-| midjourney | <img width='250px' src="noah-picasso/midj.png" /> | .. |
+| midjourney | <img width='250px' src="noah-picasso/mj.png" /> | .. |
 | simulacra | <img width='250px' src="noah-picasso/simu.png" /> | .. |
 
 > noah's ark painting by Jack Kirby
 
 | bot | image |
 | --- | --- |
-| midjourney | <img width='250px' src="noah-kirby/midj.png" /> |
+| midjourney | <img width='250px' src="noah-kirby/mj.png" /> |
 | simulacra | <img width='250px' src="noah-kirby/simu.png" /> <img width='250px' src="noah-kirby/simu2.png" /> <img width='250px' src="noah-kirby/simu3.png" /> <img width='250px' src="noah-kirby/simu4.png" /> |
 
 > Cubist Art, create a painting or sculpture that is abstract and geometric in style. The work should be composed of basic shapes and have aflat, two-dimensional appearance. The colors should be bold and primary colors.
