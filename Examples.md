@@ -56,6 +56,13 @@ How well does the bot create images to capture abstract concepts?
 | midjourney | [<img width='250px' src="time-travelers/midj.png" />](time-travelers/midj.png) |
 | simulacra | <img width='250px' src="time-travelers/simu.png" /> |
 
+> Two ships passing in the night
+
+| bot | image |
+| --- | --- |
+| midjourney | [<img width='250px' src="ships/midj.png" />](ships/midj.png) |
+| simulacra | <img width='250px' src="ships/simu.png" /> |
+
 > _Unicorns and rainbows for everyone_
 
 | bot | image |
