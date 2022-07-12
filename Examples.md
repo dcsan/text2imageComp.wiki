@@ -53,7 +53,7 @@ How well does the bot create images to capture abstract concepts?
 
 | bot | image |
 | --- | --- |
-| midjourney | [<img width='250px' src="time-travelers/midj.png" />](time-travelers/midj.png" /> |
+| midjourney | [<img width='250px' src="time-travelers/midj.png" />](time-travelers/midj.png) |
 | simulacra | <img width='250px' src="time-travelers/simu.png" /> |
 
 > _Unicorns and rainbows for everyone_
@@ -128,7 +128,7 @@ Extending concepts to the fantastical
 | bot | image | .. |
 | --- | --- | -- |
 | midjourney | <img width='250px' src="dark-stormy/midj.png" /> | .. |
-| simulacra | <img width='250px' src="dark-stormy/simu.png" /> | <img width='250px' src="dark-stormy/simu2.png" /> |
+| simulacra | <img width='250px' src="dark-stormy/simu.png" /> <img width='250px' src="dark-stormy/simu2.png" /> | .. |
 
 
 > a paparazzi photograph of Jesus going into a nightclub. Flash photography, blurred people
@@ -140,7 +140,7 @@ Extending concepts to the fantastical
 | bot | image | .. |
 | --- | --- | -- |
 | midjourney | <img width='250px' src="happy-machine/midj.png" /> | .. |
-| simulacra | <img width='250px' src="happy-machine/simu.png" /> | <img width='250px' src="happy-machine/simu2.png" /> |
+| simulacra | <img width='250px' src="happy-machine/simu.png" /> <img width='250px' src="happy-machine/simu2.png" /> |
 
 
 # Emotion
@@ -161,7 +161,7 @@ Extending concepts to the fantastical
 | bot | image | .. |
 | --- | --- | -- |
 | midjourney | <img width='250px' src="cyber-jester/midj.png" /> | .. |
-| simulacra | <img width='250px' src="cyber-jester/simu.png" /> | <img width='250px' src="cyber-jester/simu2.png" /> |
+| simulacra | <img width='250px' src="cyber-jester/simu.png" /> <img width='250px' src="cyber-jester/simu2.png" /> |
 
 
 # Style Transfer
