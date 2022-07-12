@@ -18,7 +18,7 @@ To set common modifiers to be appended to the prompts until further notice, to a
 
 ## v1 The fairy and the Ogre
 
-> The basic prompt and story.
+The basic prompt and story.
 
 | image | prompt |
 | --- | --- |
@@ -41,6 +41,19 @@ By applying consistent prompts we can get a more common style across the whole s
 | <img width='250px' src="storytelling/fairytale/v2/simu/p4/simu.png" /> | studio ghibli A small and pretty girl is kissing the huge green ogre and she is smiling in the forest |
 | <img width='250px' src="storytelling/fairytale/v2/simu/p5/simu.png" /> | the fairy girl learned from the ogre that appearances can be deceiving |
 
+## v2 with MidJourney
+
+
+| image | prompt |
+| --- | --- |
+| <img width='250px' src="storytelling/fairytale/v2/midj/p1/midj.png" /> | studio ghibli a pretty young girl in a red hood is lost in the forest late at night darkness scary |
+| <img width='250px' src="storytelling/fairytale/v2/midj/p2/midj.png" /> | studio ghibli a pretty young girl in a red hood meets a green ogre in the dark forest. the ogre is holding a candle and smiling |
+| <img width='250px' src="storytelling/fairytale/v2/midj/p3/midj.png" /> | studio ghibli the huge green ogre is smiling and offers to help a scared and pretty girl in a dark forest |
+| <img width='250px' src="storytelling/fairytale/v2/midj/p4/midj.png" /> | studio ghibli A small and pretty girl is kissing the huge green ogre and she is smiling in the forest |
+| <img width='250px' src="storytelling/fairytale/v2/midj/p5/midj.png" /> | the fairy girl learned from the ogre that appearances can be deceiving |
+
+
+----
 
 <style type="text/css" rel="stylesheet">
 img {

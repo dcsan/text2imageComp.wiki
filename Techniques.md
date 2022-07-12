@@ -1,5 +1,4 @@
-# Beauty
-
+# Techniques
 
 What is that makes a great image or composition?
 
