@@ -29,9 +29,9 @@ The basic prompt and story.
 | <img width='250px' src="storytelling/fairytale/v1/simu/p5/simu.png" /> | the fairy girl learned from the ogre that appearances can be deceiving
 
 
-## v2 The fairy and the Ogre
+## v2 (Studio Ghibli style) with Simulacra
 
-By applying consistent prompts we can get a more common style across the whole story.
+By expanding the prompts and applying more detail for each character throughout, we can get a more common style across the whole story.
 
 | image | prompt |
 | --- | --- |
@@ -41,8 +41,9 @@ By applying consistent prompts we can get a more common style across the whole s
 | <img width='250px' src="storytelling/fairytale/v2/simu/p4/simu.png" /> | studio ghibli A small and pretty girl is kissing the huge green ogre and she is smiling in the forest |
 | <img width='250px' src="storytelling/fairytale/v2/simu/p5/simu.png" /> | the fairy girl learned from the ogre that appearances can be deceiving |
 
-## v2 with MidJourney
+## v2 (Studio Ghibli style) with MidJourney
 
+Same prompts
 
 | image | prompt |
 | --- | --- |
