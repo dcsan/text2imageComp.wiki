@@ -174,5 +174,13 @@ Extending concepts to the fantastical
 | --- | --- | -- | -- | -- |
 | midjourney | <img src="noah-kirby/midj.png" width="250px" /> | .. |
 | simulacra | <img src="noah-kirby/simu.png" width="250px" /> | <img src="noah-kirby/simu2.png" width="250px" /> | <img src="noah-kirby/simu3.png" width="250px" /> | <img src="noah-kirby/simu4.png" width="250px" />
+
+> Cubist Art, create a painting or sculpture that is abstract and geometric in style. The work should be composed of basic shapes and have aflat, two-dimensional appearance. The colors should be bold and primary colors.
+
+| bot | image | .. | .. | .. |
+| --- | --- | -- | -- | -- |
+| midjourney | <img src="cubist/midj.png" width="250px" /> | .. |
+| simulacra | <img src="cubist/simu.png" width="250px" /> | .. |
+
 ...
 
