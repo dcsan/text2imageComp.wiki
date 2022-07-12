@@ -187,7 +187,7 @@ Extending concepts to the fantastical
 | midjourney | <img width='250px' src="cubist/midj.png" /> | .. |
 | simulacra | <img width='250px' src="cubist/simu.png" /> | .. |
 
-...
+----
 
 <style type="text/css" rel="stylesheet">
 h2 {

@@ -1,26 +1,5 @@
 # Beauty
 
-<style type="text/css" rel="stylesheet">
-img {
-    width: 250px;
-    border-radius: 10px;
-}
-h2 {
-    border-top: 1px solid #ccc;
-    margin-top: 30px;
-}
-blockquote {
-    border: 1px solid #444;
-    padding: 5px;
-    font-style: italic;
-    border-radius: 5px;
-    margin: 0px;
-}
-
-.thumb {
-    width: 100px;
-}
-</style>
 
 What is that makes a great image or composition?
 
@@ -157,3 +136,25 @@ This is without any related image prompt.
 references [learn aesthetics](https://www.canva.com/learn/composition-basics-20-ways-create-aesthetically-pleasing-photos/)
 
 
+
+<style type="text/css" rel="stylesheet">
+img {
+    width: 250px;
+    border-radius: 10px;
+}
+h2 {
+    border-top: 1px solid #ccc;
+    margin-top: 30px;
+}
+blockquote {
+    border: 1px solid #444;
+    padding: 5px;
+    font-style: italic;
+    border-radius: 5px;
+    margin: 0px;
+}
+
+.thumb {
+    width: 100px;
+}
+</style>

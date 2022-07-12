@@ -1,18 +1,5 @@
 # Storytelling
 
-<style type="text/css" rel="stylesheet">
-img {
-    width: 250px;
-    border-radius: 10px;
-}
-h2 {
-    border-top: 1px solid #ccc;
-    margin-top: 30px;
-}
-blockquote {
-    font-style: italic;
-}
-</style>
 
 ## Feature requests
 
@@ -35,11 +22,11 @@ To set common modifiers to be appended to the prompts until further notice, to a
 
 | image | prompt |
 | --- | --- |
-![p1](storytelling/fairytale/v1/simu/p1/simu.png) | once upon a time a fairy girl got lost in the forest |
-![p2](storytelling/fairytale/v1/simu/p2/simu.png) | a fairy girl bumped into a hideous ogre |
-![p3](storytelling/fairytale/v1/simu/p3/simu.png) | the ogre was very kind to the fairy girl
-![p4](storytelling/fairytale/v1/simu/p4/simu.png) | the ogre and the fairy girl became very good friends
-![p5](storytelling/fairytale/v1/simu/p5/simu.png) | the fairy girl learned from the ogre that appearances can be deceiving
+| <img width='250px' src="storytelling/fairytale/v1/simu/p1/simu.png" /> | once upon a time a fairy girl got lost in the forest |
+| <img width='250px' src="storytelling/fairytale/v1/simu/p2/simu.png" /> | a fairy girl bumped into a hideous ogre |
+| <img width='250px' src="storytelling/fairytale/v1/simu/p3/simu.png" /> | the ogre was very kind to the fairy girl
+| <img width='250px' src="storytelling/fairytale/v1/simu/p4/simu.png" /> | the ogre and the fairy girl became very good friends
+| <img width='250px' src="storytelling/fairytale/v1/simu/p5/simu.png" /> | the fairy girl learned from the ogre that appearances can be deceiving
 
 
 ## v2 The fairy and the Ogre
@@ -48,10 +35,23 @@ By applying consistent prompts we can get a more common style across the whole s
 
 | image | prompt |
 | --- | --- |
-![p1](storytelling/fairytale/v2/simu/p1/simu.png) | studio ghibli a pretty young girl in a red hood is lost in the forest late at night darkness scary |
-![p2](storytelling/fairytale/v2/simu/p2/simu.png) ![p2.1](storytelling/fairytale/v2/simu/p2/simu2.png) ![p2.2](storytelling/fairytale/v2/simu/p2/simu3.png) ![p2.2](storytelling/fairytale/v2/simu/p2/simu4.png) ![p2.2](storytelling/fairytale/v2/simu/p2/simu5.png) ![p2.2](storytelling/fairytale/v2/simu/p2/simu6.png)  | studio ghibli a pretty young girl in a red hood meets a green ogre in the dark forest. the ogre is holding a candle and smiling |
-![p3](storytelling/fairytale/v2/simu/p3/simu.png) | studio ghibli the huge green ogre is smiling and offers to help a scared and pretty girl in a dark forest
-![p4](storytelling/fairytale/v2/simu/p4/simu.png) | studio ghibli A small and pretty girl is kissing the huge green ogre and she is smiling in the forest
-![p5](storytelling/fairytale/v2/simu/p5/simu.png) | the fairy girl learned from the ogre that appearances can be deceiving
+| <img width='250px' src="storytelling/fairytale/v2/simu/p1/simu3.png" /> | studio ghibli a pretty young girl in a red hood is lost in the forest late at night darkness scary |
+| <img width='250px' src="storytelling/fairytale/v2/simu/p2/simu5.png" /> | studio ghibli a pretty young girl in a red hood meets a green ogre in the dark forest. the ogre is holding a candle and smiling |
+| <img width='250px' src="storytelling/fairytale/v2/simu/p3/simu.png" /> | studio ghibli the huge green ogre is smiling and offers to help a scared and pretty girl in a dark forest |
+| <img width='250px' src="storytelling/fairytale/v2/simu/p4/simu.png" /> | studio ghibli A small and pretty girl is kissing the huge green ogre and she is smiling in the forest |
+| <img width='250px' src="storytelling/fairytale/v2/simu/p5/simu.png" /> | the fairy girl learned from the ogre that appearances can be deceiving |
 
 
+<style type="text/css" rel="stylesheet">
+img {
+    width: 250px;
+    border-radius: 10px;
+}
+h2 {
+    border-top: 1px solid #ccc;
+    margin-top: 30px;
+}
+blockquote {
+    font-style: italic;
+}
+</style>
