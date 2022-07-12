@@ -13,7 +13,7 @@ How well does the bot create images to capture abstract concepts?
 | bot | image |
 | --- | --- |
 | midjourney | [<img width='250px' src="beauty/midj.png" />](beauty/midj.png) |
-| simulacra | <img width='250px' src="beauty/simu.png" /> |
+| simulacra | <img width='250px' src="beauty/simu.png" /> <img width='250px' src="beauty/simu2.png" /> <img width='250px' src="beauty/simu3.png" />|
 
 
 # Faces
@@ -46,8 +46,8 @@ How well does the bot create images to capture abstract concepts?
 
 | bot | image |
 | --- | --- |
-| midjourney | [<img width='250px' src="tokyo/midj.png" />](tokyo/midj.png" /> |
-| simulacra | [<img width='250px' src="tokyo/simu.png" />](tokyo/simu.png" /> |
+| midjourney | [<img width='250px' src="tokyo/midj.png" />](tokyo/midj.png) |
+| simulacra | [<img width='250px' src="tokyo/simu.png" />](tokyo/simu.png) |
 
 > _Time travelers_
 
@@ -150,7 +150,7 @@ Extending concepts to the fantastical
 | bot | image | .. |
 | --- | --- | -- |
 | midjourney | <img width='250px' src="panic-attack/midj.png" /> | .. |
-| simulacra | <img width='250px' src="panic-attack/simu.png" /> <img width='250px' src="panic-attack/simu2.png" /> <img width='250px' src="panic-attack/simu3.png" /> <img width='250px' src="panic-attack/simu4.png" /> <img width='250px' src="panic-attack/simu5.png" /> | |
+| simulacra | <img width='250px' src="panic-attack/simu.png" /> <img width='250px' src="panic-attack/simu2.png" /> <img width='250px' src="panic-attack/simu3.png" /> <img width='250px' src="panic-attack/simu4.png" /> <img width='250px' src="panic-attack/simu5.png" /> | .. |
 
 
 # Illustrative
@@ -175,8 +175,8 @@ Extending concepts to the fantastical
 
 > noah's ark painting by Jack Kirby
 
-| bot | image | .. | .. | .. |
-| --- | --- | -- | -- | -- |
+| bot | image | .. |
+| --- | --- | -- |
 | midjourney | <img width='250px' src="noah-kirby/midj.png" /> | .. |
 | simulacra | <img width='250px' src="noah-kirby/simu.png" /> <img width='250px' src="noah-kirby/simu2.png" /> <img width='250px' src="noah-kirby/simu3.png" /> <img width='250px' src="noah-kirby/simu4.png" /> |
 
