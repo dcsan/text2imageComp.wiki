@@ -37,7 +37,7 @@ How well does the bot create images to capture abstract concepts?
 | bot | image | comment |
 | --- | --- | --- |
 | midjourney | <img width='250px' src="real-beauty/midj.png" /> |
-| simulacra | <img width='250px' src="real-beauty/simu.png" /> |
+| simulacra | <img width='250px' src="real-beauty/simu.png" /> <img width='250px' src="real-beauty/simu2.png" /> <img width='250px' src="real-beauty/simu3.png" /> |
 
 
 # Scenes
