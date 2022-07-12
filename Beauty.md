@@ -10,3 +10,27 @@
 
 ## Palettes
 
+
+
+## Color Contrast
+
+
+
+## Composition
+
+avoid items overlapping in either layer
+
+## Lighting
+
+
+
+# Effects
+
+> super flowers, minimaliste, photorealism, glitch
+
+- glitch
+
+| bot | image | comment |
+| --- | --- | --- |
+| midjourney | <img src="effects/glitch/midj.png" width="250px" /> |
+| simulacra | <img src="effects/glitch/simu.png" width="250px" /> |

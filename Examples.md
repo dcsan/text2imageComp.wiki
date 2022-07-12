@@ -32,6 +32,13 @@ How well does the bot create images to capture abstract concepts?
 | midjourney | <img src="paparazzi/midj.png" width="250px" /> |
 | simulacra | <img src="paparazzi/simu.png" width="250px" /> |
 
+> a realistic beautiful woman, night time, wavy hairstyle, white hair, character concept art, created by Ross Tran, intricate accurate details, artstation trending, octane render, cinematic color grading, muted colors, soft light, cinematic, 8K
+
+| bot | image | comment |
+| --- | --- | --- |
+| midjourney | <img src="real-beauty/midj.png" width="250px" /> |
+| simulacra | <img src="real-beauty/simu.png" width="250px" /> |
+
 
 # Scenes
 
@@ -128,6 +135,15 @@ Extending concepts to the fantastical
 | simulacra | <img src="happy-machine/simu.png" width="250px" /> | <img src="happy-machine/simu2.png" width="250px" /> |
 
 
+# Emotion
+
+> how a panic attack feels
+
+| bot | image | .. |
+| --- | --- | -- |
+| midjourney | <img src="panic-attack/midj.png" width="250px" /> | .. |
+| simulacra | <img src="panic-attack/simu.png" width="250px" /> |  |
+
 
 # Abstract
 
@@ -149,13 +165,14 @@ Extending concepts to the fantastical
 
 | bot | image | .. |
 | --- | --- | -- |
-| midjourney | <img src="noah/midj.png" width="250px" /> | .. |
-| simulacra | <img src="noah/simu.png" width="250px" /> | <img src="noah/simu2.png" width="250px" /> |
+| midjourney | <img src="noah-picasso/midj.png" width="250px" /> | .. |
+| simulacra | <img src="noah-picasso/simu.png" width="250px" /> | .. |
 
 > noah's ark painting by Jack Kirby
 
-| bot | image | .. |
-| --- | --- | -- |
+| bot | image | .. | .. | .. |
+| --- | --- | -- | -- | -- |
 | midjourney | <img src="noah-kirby/midj.png" width="250px" /> | .. |
-| simulacra | <img src="noah-kirby/simu.png" width="250px" /> | <img src="noah-kirby/simu2.png" width="250px" /> |
+| simulacra | <img src="noah-kirby/simu.png" width="250px" /> | <img src="noah-kirby/simu2.png" width="250px" /> | <img src="noah-kirby/simu3.png" width="250px" /> | <img src="noah-kirby/simu4.png" width="250px" />
+...
 
