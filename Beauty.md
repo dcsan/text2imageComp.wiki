@@ -4,8 +4,7 @@
 
 | bot | image | comment |
 | --- | --- | --- |
-| midjourney | <img src="time-travelers/midj.png" width="250px" /> | separation [[#symetry]] [centering]`
-
+| midjourney | <img src="time-travelers/midj.png" width="250px" /> | separation [[#symetry]] [centering](#centering) |
 | simulacra | <img src="time-travelers/simu.png" width="250px" /> |
 
 
@@ -14,7 +13,7 @@
 
 | bot | image | comment |
 | --- | --- | --- |
-| midjourney | <img src="composition/centering/midj.png" width="250px" /> | `[separation] [symetry] [centering]` [depth](#depth) |
+| midjourney | <img src="composition/centering/midj.png" width="250px" /> | [separation] [symetry] [centering] [depth](#depth) |
 | simulacra | <img src="composition/centering/simu.png" width="250px" /> |
 
 ## Palettes
@@ -28,6 +27,9 @@
 ## Composition
 
 avoid items overlapping in either layer
+
+## Centering
+
 centered elements, surrounded by background or detail elements
 
 > Ghostbusters inside a glass jar, insanely detailed, epic lighting, cinematic composition, hyperrealistic, 8k render
@@ -38,7 +40,7 @@ centered elements, surrounded by background or detail elements
 
 
 
-# Effects
+## ImageEffects
 
 > super flowers, minimaliste, photorealism, glitch
 
@@ -50,7 +52,7 @@ centered elements, surrounded by background or detail elements
 | simulacra | <img src="effects/glitch/simu.png" width="250px" /> |
 
 
-# Depth
+## Depth
 
 Depth of field
 
