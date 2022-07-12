@@ -175,17 +175,17 @@ Extending concepts to the fantastical
 
 > noah's ark painting by Jack Kirby
 
-| bot | image | .. |
-| --- | --- | -- |
-| midjourney | <img width='250px' src="noah-kirby/midj.png" /> | .. |
+| bot | image |
+| --- | --- |
+| midjourney | <img width='250px' src="noah-kirby/midj.png" /> |
 | simulacra | <img width='250px' src="noah-kirby/simu.png" /> <img width='250px' src="noah-kirby/simu2.png" /> <img width='250px' src="noah-kirby/simu3.png" /> <img width='250px' src="noah-kirby/simu4.png" /> |
 
 > Cubist Art, create a painting or sculpture that is abstract and geometric in style. The work should be composed of basic shapes and have aflat, two-dimensional appearance. The colors should be bold and primary colors.
 
-| bot | image | .. | .. | .. |
-| --- | --- | -- | -- | -- |
-| midjourney | <img width='250px' src="cubist/midj.png" /> | .. |
-| simulacra | <img width='250px' src="cubist/simu.png" /> | .. |
+| bot | image |
+| --- | --- |
+| midjourney | <img width='250px' src="cubist/midj.png" /> |
+| simulacra | <img width='250px' src="cubist/simu.png" /> |
 
 ----
 
