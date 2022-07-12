@@ -15,8 +15,7 @@ eg for images with good coloring, apply as a palette / tones modifier.
 
 ## Improve the bot workflow
 
-* **show options first**: Let the user select the options they want to use, this also acts as a voting feedback loop.
-* **allow easier prompt editing and refinement** to just edit or add to the previous prompt without typing the whole thing again.
+[details here](BotDesign)
 
 ## Prompt analysis
 

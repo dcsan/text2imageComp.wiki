@@ -27,3 +27,12 @@ In future discord bots will be prevented from eavesdropping a catch all on conve
 
 Prompts also are clearer what is required, and there's a menu so they're easier to find.
 
+
+## Prompt editing
+
+Allow gradual editing and addition to the prompts, rather than retyping everything each time.
+
+## Prompt Breakdown
+
+We could provide initial analysis of the prompt, for example the semantic chunking, and [any related images that are found in the LAION or other datasets](https://rom1504.github.io/clip-retrieval/?back=https%3A%2F%2Fknn5.laion.ai&index=laion5B&useMclip=false&query=a+cute+robot)
+
