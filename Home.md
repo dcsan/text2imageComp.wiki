@@ -2,18 +2,18 @@ Welcome to the text2imageComp wiki!
 
 Comparing text2image AI generators
 
-Current images:
+## Current images:
 - [Examples](Examples) and comparison of renders by different AIs
 - [Techniques](Techniques) to make images more beautiful
 
-Next steps:
-- [storytelling](storytelling) using AI images to tell a story
-- [bot-design](#bot-design) best UX for community applications
+## Next steps:
+- [Storytelling](storytelling) using AI images to tell a story
+- [Bot Design](BotDesign) best UX for community applications
+- [Ideas](Ideas)
 
-Notes:
+## Notes:
 - [Prompts](prompts.txt) selection of prompts to use
-- [Notes](Notes)
-
+- [Other Notes](Notes)
 
 ## Links
 
