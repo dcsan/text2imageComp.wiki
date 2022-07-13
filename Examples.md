@@ -83,21 +83,24 @@ Extending concepts to the fantastical
 
 > a still of Kermit the Frog in Mad Max Fury Road
 
-| bot        | image                                                                                                                                                                                                          |
-| ---------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| dalle-2    | <img width='250px' src="madmax-kermit/dall.jpg" />                                                                                                                                                             |
-| simulacra  | <img width='250px' src="madmax-kermit/simu.png" /> <img width='250px' src="madmax-kermit/simu2.png" /> <img width='250px' src="madmax-kermit/simu3.png" /><img width='250px' src="madmax-kermit/simu4.png" />  |
-| midjourney | <img width='250px' src="madmax-kermit/midj.png" /> <img width='250px' src="madmax-kermit/midj2.png" /> <img width='250px' src="madmax-kermit/midj3.png" /> <img width='250px' src="madmax-kermit/midj4.png" /> |
+| bot                                                                                                                            | image                                                                                                                                                                                                          |
+| ------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| dalle-2                                                                                                                        | <img width='250px' src="madmax-kermit/dall.jpg" />                                                                                                                                                             |
+| simulacra                                                                                                                      | <img width='250px' src="madmax-kermit/simu.png" /> <img width='250px' src="madmax-kermit/simu2.png" /> <img width='250px' src="madmax-kermit/simu3.png" /><img width='250px' src="madmax-kermit/simu4.png" />  |
+| midjourney                                                                                                                     | <img width='250px' src="madmax-kermit/midj.png" /> <img width='250px' src="madmax-kermit/midj2.png" /> <img width='250px' src="madmax-kermit/midj3.png" /> <img width='250px' src="madmax-kermit/midj4.png" /> |
+| [LMD1.6](https://colab.research.google.com/github/multimodalart/MajestyDiffusion/blob/main/latent.ipynb#scrollTo=fmafGmcyT1mZ) | <img width='250px' src="madmax-kermit/lmdv16.1.png" /> <img width='250px' src="madmax-kermit/lmdv16.2.png" />                                                                                                  |
+| [LDiff](https://github.com/CompVis/latent-diffusion)                                                                           | <img width='250px' src="madmax-kermit/ldif.1.png" /> <img width='250px' src="madmax-kermit/ldif.2.png" />                                                                                                      |
 
 ## Madmax Muppets
 
 > Muppets in Mad Max
 
-| bot        | image                                                                                                                                                                                                                 |
-| ---------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| dalle-2    | <img width='250px' src="madmax-muppets/dall.jpg" />  <img width='250px' src="madmax-muppets/dall2.jpg" />  <img width='250px' src="madmax-muppets/dall3.jpg" />  <img width='250px' src="madmax-muppets/dall4.jpg" /> |
-| simulacra  | <img width='250px' src="madmax-muppets/simu.png" /> <img width='250px' src="madmax-muppets/simu2.png" /> <img width='250px' src="madmax-muppets/simu3.png" /><img width='250px' src="madmax-muppets/simu4.png" />     |
-| midjourney | <img width='250px' src="madmax-muppets/midj.png" /> <img width='250px' src="madmax-muppets/midj2.png" /> <img width='250px' src="madmax-muppets/midj3.png" /> <img width='250px' src="madmax-muppets/midj4.png" />    |
+| bot                                                                                                                            | image                                                                                                                                                                                                                 |
+| ------------------------------------------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| dalle-2                                                                                                                        | <img width='250px' src="madmax-muppets/dall.jpg" />  <img width='250px' src="madmax-muppets/dall2.jpg" />  <img width='250px' src="madmax-muppets/dall3.jpg" />  <img width='250px' src="madmax-muppets/dall4.jpg" /> |
+| simulacra                                                                                                                      | <img width='250px' src="madmax-muppets/simu.png" /> <img width='250px' src="madmax-muppets/simu2.png" /> <img width='250px' src="madmax-muppets/simu3.png" /><img width='250px' src="madmax-muppets/simu4.png" />     |
+| midjourney                                                                                                                     | <img width='250px' src="madmax-muppets/midj.png" /> <img width='250px' src="madmax-muppets/midj2.png" /> <img width='250px' src="madmax-muppets/midj3.png" /> <img width='250px' src="madmax-muppets/midj4.png" />    |
+| [LMD1.6](https://colab.research.google.com/github/multimodalart/MajestyDiffusion/blob/main/latent.ipynb#scrollTo=fmafGmcyT1mZ) | <img width='250px' src="madmax-muppets/lmdv16.1.png" /> <img width='250px' src="madmax-muppets/lmdv16.2.png" />                                                                                                       |
 
 
 
@@ -117,22 +120,22 @@ Extending concepts to the fantastical
 | bot        | image                                           |
 | ---------- | ----------------------------------------------- |
 | midjourney | <img width='250px' src="octoskater/midj.png" /> |
-| Lat Dif    | <img width='250px' src="octoskater/lmd.png" />  |
 | simulacra  | <img width='250px' src="octoskater/simu.png" /> |
+| LMD 1.6    | <img width='250px' src="octoskater/lmd.png" />  |
 
 > Ghostbusters inside a glass jar, insanely detailed, epic lighting, cinematic composition, hyperrealistic, 8k render
 
 | bot        | image                                                                                                                                                                                                                                                         |
 | ---------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| midjourney | <img width='250px' src="ghostbusters/mj.png" />                                                                                                                                                                                                               |
+| midjourney | <img width='250px' src="ghostbusters/midj.png" /> <img width='250px' src="ghostbusters/midj2.png" /> <img width='250px' src="ghostbusters/midj3.png" /> <img width='250px' src="ghostbusters/midj4.png" />                                                    |
 | simulacra  | <img width='250px' src="ghostbusters/simu.png" /> <img width='250px' src="ghostbusters/simu2.png" /> <img width='250px' src="ghostbusters/simu3.png" /> <img width='250px' src="ghostbusters/simu4.png" /> <img width='250px' src="ghostbusters/simu5.png" /> |
 
 > a new type of fish discovered in the deepest darkest sea, neon lighting vivid saturated palette
 
-| bot        | image                                                                                                                                                                                                                                                         |
-| ---------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| midjourney | <img width='250px' src="neon-fish/mj.png" />                                                                                                                                                                                                                  |
-| simulacra  | <img width='250px' src="ghostbusters/simu.png" /> <img width='250px' src="ghostbusters/simu2.png" /> <img width='250px' src="ghostbusters/simu3.png" /> <img width='250px' src="ghostbusters/simu4.png" /> <img width='250px' src="ghostbusters/simu5.png" /> |
+| bot        | image                                                                                                                                                                                                                                          |
+| ---------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| midjourney | <img width='250px' src="neon-fish/midj.png" />                                                                                                                                                                                                 |
+| simulacra  | <img width='250px' src="neon-fish/simu.png" /> <img width='250px' src="neon-fish/simu2.png" /> <img width='250px' src="neon-fish/simu3.png" /> <img width='250px' src="neon-fish/simu4.png" /> <img width='250px' src="neon-fish/simu5.png" /> |
 
 # Storytelling
 
@@ -140,7 +143,7 @@ Extending concepts to the fantastical
 
 | bot        | image                                                                                            | ..  |
 | ---------- | ------------------------------------------------------------------------------------------------ | --- |
-| midjourney | <img width='250px' src="baby-shoes/mj2.png" />                                                   | ..  |
+| midjourney | <img width='250px' src="baby-shoes/midj.png" />                                                  | ..  |
 | simulacra  | <img width='250px' src="baby-shoes/simu.png" /> <img width='250px' src="baby-shoes/simu2.png" /> | ..  |
 
 > _It was a dark and stormy night_
@@ -152,10 +155,10 @@ Extending concepts to the fantastical
 
 > a paparazzi photograph of Jesus going into a nightclub. Flash photography, blurred people
 
-| bot        | image                                                                                            | ..  |
-| ---------- | ------------------------------------------------------------------------------------------------ | --- |
-| midjourney | <img width='250px' src="jesus-club/mj3.png" />                                                   | ..  |
-| simulacra  | <img width='250px' src="jesus-club/simu.png" /> <img width='250px' src="jesus-club/simu2.png" /> | ..  |
+| bot        | image                                                                                                                                                                                              | ..  |
+| ---------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --- |
+| midjourney | <img width='250px' src="jesus-club/midj.png" />                                                                                                                                                    | ..  |
+| simulacra  | <img width='250px' src="jesus-club/simu.png" /> <img width='250px' src="jesus-club/simu2.png" /> <img width='250px' src="jesus-club/simu3.png" /> <img width='250px' src="jesus-club/simu4.png" /> | ..  |
 
 # Objects
 
