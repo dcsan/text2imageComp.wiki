@@ -8,7 +8,7 @@ To separate and "name" characters so they can be reused in other scenes, with co
 ```yaml
 defs:
     - girl: A small and pretty girl wearing a red cape. She is drawn in an anime style
-    - ogre: A huge green Ogre. He is ugly but has a kind heart.
+    - ogre: A huge green Ogre. He is ugly but has a nice smile.
     - forest: A dark forest with many tall green trees.
     - fireplace: A warm fireplace glowing red and yellow.
 ```
