@@ -9,6 +9,8 @@ To separate and "name" characters so they can be reused in other scenes, with co
 defs:
     - girl: A small and pretty girl wearing a red cape. She is drawn in an anime style
     - ogre: A huge green Ogre. He is ugly but has a kind heart.
+    - forest: A dark forest with many tall green trees.
+    - fireplace: A warm fireplace glowing red and yellow.
 ```
 
 To set common modifiers to be appended to the prompts until further notice, to apply consistency to the scenes. eg:
