@@ -54,13 +54,14 @@ How well does the bot create images to capture abstract concepts?
 | ---------- | ----------------------------------------------------------------------------------------------------------------------------------- |
 | midjourney | [<img width='250px' src="tokyo/midj.png" />](tokyo/midj.png)                                                                        |
 | simulacra  | [<img width='250px' src="tokyo/simu.png" />](tokyo/simu.png)                                                                        |
-| simulacra  | <img width='250px' src="tokyo/ldif1.png" /> <img width='250px' src="tokyo/ldif2.png" /> <img width='250px' src="tokyo/ldif3.png" /> |
+| ldif       | <img width='250px' src="tokyo/ldif1.png" /> <img width='250px' src="tokyo/ldif2.png" /> <img width='250px' src="tokyo/ldif3.png" /> |
+| min-dalle  | <img width='250px' src="tokyo/min-dalle-iter-8.png" />                                                                              |
 
 > Time travelers
 
 | bot        | image                                                                                                     |
 | ---------- | --------------------------------------------------------------------------------------------------------- |
-| midjourney | [<img width='250px' src="ships/midj.png" />](time-travelers/midj.png)                                     |
+| midjourney | [<img width='250px' src="time-travelers/midj.png" />](time-travelers/midj.png)                            |
 | simulacra  | <img width='250px' src="time-travelers/simu.png" />                                                       |
 | ldif       | <img width='250px' src="time-travelers/ldif1.png" /> <img width='250px' src="time-travelers/ldif2.png" /> |
 
