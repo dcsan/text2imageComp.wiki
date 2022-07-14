@@ -2,6 +2,13 @@
 
 Comparing different TextToImage generators across a range of properties and capabilities.
 
+
+### Models tested
+- [Latent Diffusion](https://replicate.com/nicholascelestin/latent-diffusion) from Replicate
+- MidJourney
+- [Latent Majesty Diffusion LMD1.6](https://colab.research.google.com/github/multimodalart/MajestyDiffusion/blob/main/latent.ipynb#scrollTo=fmafGmcyT1mZ)
+
+
 - Prompts - see [prompts.txt](prompts.txt)
 
 ## Concepts
