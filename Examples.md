@@ -10,21 +10,22 @@ How well does the bot create images to capture abstract concepts?
 
 > _The definition of beauty_
 
-| bot        | image                                                                                                                                 |
-| ---------- | ------------------------------------------------------------------------------------------------------------------------------------- |
-| midjourney | [<img width='250px' src="beauty/midj.png" />](beauty/midj.png)                                                                        |
-| simulacra  | <img width='250px' src="beauty/simu.png" /> <img width='250px' src="beauty/simu2.png" /> <img width='250px' src="beauty/simu3.png" /> |
+| bot        | image                                                                                                                                  |
+| ---------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| midjourney | [<img width='250px' src="beauty/midj.png" />](beauty/midj.png)                                                                         |
+| simulacra  | <img width='250px' src="beauty/simu.png" /> <img width='250px' src="beauty/simu2.png" /> <img width='250px' src="beauty/simu3.png" />  |
+| ldif       | <img width='250px' src="beauty/ldif1.png" /> <img width='250px' src="beauty/ldif2.png" /> <img width='250px' src="beauty/ldif3.png" /> |
 
 # Faces
 
-> _A high resolution photo of a girl putting make up on in the mirror looking at herself_
+> A high resolution photo of a girl putting make up on in the mirror looking at herself
 
 | bot        | image                                            | comment |
 | ---------- | ------------------------------------------------ | ------- |
 | midjourney | <img width='250px' src="mirror-girl/midj.png" /> |
 | simulacra  | <img width='250px' src="mirror-girl/simu.png" /> |
 
-> _a color paparazzi photo of Mick Jagger eating a hamburger national inquirer cover_
+> A color paparazzi photo of Mick Jagger eating a hamburger national inquirer cover
 
 | bot        | image                                          | comment |
 | ---------- | ---------------------------------------------- | ------- |
@@ -33,8 +34,8 @@ How well does the bot create images to capture abstract concepts?
 
 > a realistic beautiful woman, night time, wavy hairstyle, white hair, character concept art, created by Ross Tran, intricate accurate details, artstation trending, octane render, cinematic color grading, muted colors, soft light, cinematic, 8K
 
-| bot        | image                                                                                                                                                | comment |
-| ---------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- | ------- |
+| bot        | image                                                                                                                                                |
+| ---------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
 | midjourney | <img width='250px' src="real-beauty/midj.png" />                                                                                                     |
 | simulacra  | <img width='250px' src="real-beauty/simu.png" /> <img width='250px' src="real-beauty/simu2.png" /> <img width='250px' src="real-beauty/simu3.png" /> |
 
@@ -42,24 +43,27 @@ How well does the bot create images to capture abstract concepts?
 
 > rainy tokyo street scene at night lots of neon lights reflections high resolution photo
 
-| bot        | image                                                        |
-| ---------- | ------------------------------------------------------------ |
-| midjourney | [<img width='250px' src="tokyo/midj.png" />](tokyo/midj.png) |
-| simulacra  | [<img width='250px' src="tokyo/simu.png" />](tokyo/simu.png) |
+| bot        | image                                                                                                                               |
+| ---------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| midjourney | [<img width='250px' src="tokyo/midj.png" />](tokyo/midj.png)                                                                        |
+| simulacra  | [<img width='250px' src="tokyo/simu.png" />](tokyo/simu.png)                                                                        |
+| simulacra  | <img width='250px' src="tokyo/ldif1.png" /> <img width='250px' src="tokyo/ldif2.png" /> <img width='250px' src="tokyo/ldif3.png" /> |
 
-> _Time travelers_
+> Time travelers
 
-| bot        | image                                                                          |
-| ---------- | ------------------------------------------------------------------------------ |
-| midjourney | [<img width='250px' src="time-travelers/midj.png" />](time-travelers/midj.png) |
-| simulacra  | <img width='250px' src="time-travelers/simu.png" />                            |
+| bot        | image                                                                                                     |
+| ---------- | --------------------------------------------------------------------------------------------------------- |
+| midjourney | [<img width='250px' src="ships/midj.png" />](time-travelers/midj.png)                                     |
+| simulacra  | <img width='250px' src="time-travelers/simu.png" />                                                       |
+| ldif       | <img width='250px' src="time-travelers/ldif1.png" /> <img width='250px' src="time-travelers/ldif2.png" /> |
 
 > Two ships passing in the night
 
-| bot        | image                                                        |
-| ---------- | ------------------------------------------------------------ |
-| midjourney | [<img width='250px' src="ships/midj.png" />](ships/midj.png) |
-| simulacra  | <img width='250px' src="ships/simu.png" />                   |
+| bot        | image                                                                                                                              |
+| ---------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| midjourney | [<img width='250px' src="ships/midj.png" />](ships/midj.png)                                                                       |
+| simulacra  | <img width='250px' src="ships/simu.png" />                                                                                         |
+| ldif       | <img width='250px' src="ships/ldif1.png" /> <img width='250px' src="ships/ldif2.png" /><img width='250px' src="ships/ldif3.png" /> |
 
 > _Unicorns and rainbows for everyone_
 
@@ -122,6 +126,20 @@ Extending concepts to the fantastical
 | midjourney | <img width='250px' src="octoskater/midj.png" /> |
 | simulacra  | <img width='250px' src="octoskater/simu.png" /> |
 | LMD 1.6    | <img width='250px' src="octoskater/lmd.png" />  |
+
+## Panda Bicycle
+
+> photograph of a panda riding a bicycle
+
+| bot        | image                                                                                                                                                                                                                                               |
+| ---------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| midjourney | <img width='250px' src="panda-bike/midj.png" />                                                                                                                                                                                                     |
+| simulacra  | <img width='250px' src="panda-bike/simu.png" /> <img width='250px' src="panda-bike/simu2.png" /> <img width='250px' src="panda-bike/simu3.png" /> <img width='250px' src="panda-bike/simu4.png" /> <img width='250px' src="panda-bike/simu5.png" /> |
+
+image 5 expanded to:
+> Painting of a Panda riding a bicycle realistic detailed digital art by Maxwell Boas Jessica Rossier Christian Dimitrov Anton Fadeev trending on Artstation CGSociety rendered in Unreal Engine 4k HQ
+
+
 
 > Ghostbusters inside a glass jar, insanely detailed, epic lighting, cinematic composition, hyperrealistic, 8k render
 
