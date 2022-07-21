@@ -12,38 +12,6 @@ The basic prompt and story.
 | <img width='250px' src="storytelling/fairytale/v1/simu/p4/simu.png" /> | the ogre and the fairy girl became very good friends                   |
 | <img width='250px' src="storytelling/fairytale/v1/simu/p5/simu.png" /> | the fairy girl learned from the ogre that appearances can be deceiving |
 
-## Reusable Components
-
-To separate and "name" characters so they can be reused in other scenes, with consistency. Like some type of definition.
-
-```yaml
-defs:
-    - girl: A small and pretty girl wearing a red cape
-    - ogre: A huge green Ogre. He is ugly but has a nice smile.
-    - forest: A dark forest with many tall green trees.
-    - fireplace: A warm fireplace glowing red and yellow.
-    - style: In the style of Studio Ghibli, blurred background
-```
-
-To set common modifiers to be appended to the prompts until further notice, to apply consistency to the scenes.
-
-So a basic prompt:
-
-> Once upon a time
-> <span class='word'>a girl</span>
-> got lost in
-> <span class='word'>the forest</span>
-
-gets transformed to:
-
-> Once upon a time
-> <span class='block'>A small and pretty girl wearing a red cape</span>
-> got lost in
->
-> <span class='block'>A dark forest with many tall green trees.</span>
-> <span class='block'>In the style of Studio Ghibli, blurred background</span>
-
-
 
 ## v2 (Studio Ghibli style) with Simulacra
 
@@ -76,6 +44,49 @@ Same prompts
 | <img width='250px' src="storytelling/fairytale/v2/midj/p3/midj.png" /> | studio ghibli the huge green ogre is smiling and offers to help a scared and pretty girl in a dark forest                       |
 | <img width='250px' src="storytelling/fairytale/v2/midj/p4/midj.png" /> | studio ghibli A small and pretty girl is kissing the huge green ogre and she is smiling in the forest                           |
 | <img width='250px' src="storytelling/fairytale/v2/midj/p5/midj.png" /> | the fairy girl learned from the ogre that appearances can be deceiving                                                          |
+
+
+
+
+## Reusable Components / Expanded text
+
+To separate and "name" characters so they can be reused in other scenes, with consistency. Like some type of definition.
+
+```yaml
+defs:
+    - girl: A pretty girl wearing a red cape
+    - forest: A dark and scary looking forest with many tall green trees.
+    - ogre: A huge green, ugly Ogre with a nice smile.
+    - fireplace: A warm fireplace glowing red and yellow.
+    - style: In the style of Studio Ghibli, blurred background
+```
+
+To set common modifiers to be appended to the prompts until further notice, to apply consistency to the scenes.
+
+So a basic prompt:
+
+> Once upon a time
+> <span class='word'>a girl</span>
+> got lost in
+> <span class='word'>the forest</span>
+
+gets transformed to:
+
+> Once upon a time
+> <span class='block'>A small and pretty girl wearing a red cape</span>
+> got lost in
+>
+> <span class='block'>A dark forest with many tall green trees.</span>
+> <span class='block'>In the style of Studio Ghibli, blurred background</span>
+
+
+prompts:
+
+| before                            | after                                                                                                                                                                                                        |
+| --------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| A girl is lost in the forest      | A pretty girl wearing a red cape / is lost in / A dark and scary looking forest with many tall green trees in the style of Studio Ghibli                                                                     |
+| The girl met a scary looking Ogre | A pretty girl wearing a red cape / met / A huge green, ugly Ogre with a nice smile / who is holding a candle / in / A dark and scary looking forest with many tall green trees in the style of Studio Ghibli |
+
 
 
 ----
